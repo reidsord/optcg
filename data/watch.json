@@ -1,4 +1,4 @@
-{"pattern":{"Store Tournament": {"series": 1, "hourET": 10.0, "leadDays": 21}, "Pirates Party": {"series": 3, "hourET": 15.0, "leadDays": 52}, "Release Event": {"series": 1, "hourET": 9.0, "leadDays": 14}, "Treasure Cup": {"series": 1, "hourET": 14.0, "leadDays": 14}},
+{"pattern":{"Release Event": {"series": 1, "hourET": 9.0, "leadDays": 14}, "Store Tournament": {"series": 1, "hourET": 10.0, "leadDays": 21}, "Pirates Party": {"series": 3, "hourET": 15.0, "leadDays": 52}, "Treasure Cup": {"series": 1, "hourET": 14.0, "leadDays": 14}},
 "sets":[
 {"id":"OP19","name":"BOOSTER PACK -COME IN, WORLD- [OP-19]","url":"https://en.onepiece-cardgame.com/products/op19.html","release":"2027-02-26","prerelease":"2027-02-19","expected":"2027-02-05T10:00:00-05:00","learned":false},
 {"id":"OP18","name":"BOOSTER PACK -THE DOMINANCE OF GOD- [OP-18]","url":"https://en.onepiece-cardgame.com/products/op18.html","release":"2026-11-20","prerelease":"2026-11-13","expected":"2026-10-30T10:00:00-04:00","learned":false,"alerted":["soon","today"]},
@@ -19,6 +19,7 @@
 "official":[
 {"id":"https://en.onepiece-cardgame.com/events/02_452.html","name":"Store Tournament 2026 Vol. 4","lines":["Store Registration: August 1-31, 2026","Player Registration: September 17, 2026 onwards","Store Registration: September 1-30, 2026","Player Registration: October 17, 2026 onwards","Store Registration: October 1-31, 2026","Player Registration: November 17, 2026 onwards"],"opens":"2026-11-17T00:00:00-05:00","hasTime":false,"reminded":["tomorrow","today"],"discordEvent":{"id":"1563247940896694303","opens":"2026-11-17T00:00:00-05:00"}},
 {"id":"https://en.onepiece-cardgame.com/events/02_553.html","name":"Store Treasure Cup 2026 December","lines":["Store Application Period: October 5 – 21 , 2026 [ENDED]","User Application Period: - November 20 at 11am (PST) ～"],"opens":"2026-11-20T11:00:00-08:00","hasTime":true,"reminded":["tomorrow","now"],"discordEvent":{"id":"1568284723745394789","opens":"2026-11-20T11:00:00-08:00"}},
+{"id":"https://en.onepiece-cardgame.com/events/02_560.html","name":"Manga Barcelona 32 [2026]","lines":[]},
 {"id":"https://en.onepiece-cardgame.com/events/02_573.html","name":"ONE PIECE CARD GAME NIKE Collaboration Tournament","lines":["Registration Opens: January 18","Registration Opens: February 18","Registration Opens: March 18"],"opens":"2026-03-18T00:00:00-04:00","hasTime":false,"reminded":[]},
 {"id":"https://en.onepiece-cardgame.com/events/bcgfest25-26-orlando.html","name":"BANDAI CARD GAMES Fest 26-27 in ORLANDO","lines":[]},
 {"id":"https://en.onepiece-cardgame.com/events/bcgfest26-27-london.html","name":"BANDAI CARD GAMES Fest 26-27 in LONDON","lines":[]},
@@ -47,7 +48,7 @@
 {"id":"shop.family-time-games.com","store":"Family Time Games","url":"https://shop.family-time-games.com/","miles":21.7,"snippets":[]},
 {"id":"booksnbrews.com","store":"Books & Brews","url":"http://www.booksnbrews.com","miles":21.8,"snippets":[]},
 {"id":"hotspotcollectiblesandtoys.com","store":"Hot Spot Collectibles and Toys","url":"https://www.hotspotcollectiblesandtoys.com/","miles":22.2,"snippets":[]},
-{"id":"playtestlounge.com","store":"Play Test Lounge LLC","url":"https://www.playtestlounge.com","miles":23.8,"snippets":[],"error":"HTTP Error 403: Forbidden"},
+{"id":"playtestlounge.com","store":"Play Test Lounge LLC","url":"https://www.playtestlounge.com","miles":23.8,"snippets":[]},
 {"id":"nextlevelgamesmuncie.com","store":"NLG Carmel","url":"https://www.nextlevelgamesmuncie.com/carmel-events","miles":26.9,"snippets":[]},
 {"id":"indycollectorsemporium.com","store":"Collectors Emporium","url":"https://indycollectorsemporium.com/","miles":30.4,"snippets":[]}
 ]}
