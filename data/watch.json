@@ -1,4 +1,4 @@
-{"pattern":{"Release Event": {"series": 1, "hourET": 9.0, "leadDays": 14}, "Store Tournament": {"series": 1, "hourET": 10.0, "leadDays": 21}, "Pirates Party": {"series": 3, "hourET": 15.0, "leadDays": 52}, "Treasure Cup": {"series": 1, "hourET": 14.0, "leadDays": 14}},
+{"pattern":{"Pirates Party": {"series": 3, "hourET": 15.0, "leadDays": 52}, "Store Tournament": {"series": 1, "hourET": 10.0, "leadDays": 21}, "Release Event": {"series": 1, "hourET": 9.0, "leadDays": 14}, "Treasure Cup": {"series": 1, "hourET": 14.0, "leadDays": 14}},
 "sets":[
 {"id":"OP19","name":"BOOSTER PACK -COME IN, WORLD- [OP-19]","url":"https://en.onepiece-cardgame.com/products/op19.html","release":"2027-02-26","prerelease":"2027-02-19","expected":"2027-02-05T10:00:00-05:00","learned":false},
 {"id":"OP18","name":"BOOSTER PACK -THE DOMINANCE OF GOD- [OP-18]","url":"https://en.onepiece-cardgame.com/products/op18.html","release":"2026-11-20","prerelease":"2026-11-13","expected":"2026-10-30T10:00:00-04:00","learned":false,"alerted":["soon","today"]},
@@ -27,7 +27,6 @@
 {"id":"https://en.onepiece-cardgame.com/events/extra-grand-battle-l-2026.html","name":"Large Scale Extra Grand Battle 2026","lines":[]},
 {"id":"https://en.onepiece-cardgame.com/events/flameflame_Coliseum.html","name":"Flame-Flame Fruit Coliseum","lines":[]},
 {"id":"https://en.onepiece-cardgame.com/events/heroines-battle-vol2.html","name":"Heroines Battle Vol.2","lines":["Player Application Period: October 23, 2026 onwards"],"opens":"2026-10-23T00:00:00-04:00","hasTime":false,"reminded":["tomorrow","today"]},
-{"id":"https://en.onepiece-cardgame.com/events/malltour2026.html","name":"ONE PIECE CARD GAME MALL TOUR 2026","lines":[]},
 {"id":"https://en.onepiece-cardgame.com/events/pirates-party-vol4-2026.html","name":"Pirates Party 2026 Vol. 4","lines":[]},
 {"id":"https://en.onepiece-cardgame.com/events/store-tournament-op18.html","name":"4th Anniversary Event (OP-18 Release Event)","lines":["Player Application Period: November 6, 2026 onwards"],"opens":"2026-11-06T00:00:00-05:00","hasTime":false,"reminded":["tomorrow","today"],"discordEvent":{"id":"1563247939487273042","opens":"2026-11-06T00:00:00-05:00"}},
 {"id":"https://en.onepiece-cardgame.com/events/store-tournament-st37-38.html","name":"ST-37 & ST-38 Release Event","lines":["Player Application Period: December 4, 2026 onwards"],"opens":"2026-12-04T00:00:00-05:00","hasTime":false,"reminded":[],"discordEvent":{"id":"1570721352657272903","opens":"2026-12-04T00:00:00-05:00"}},
@@ -48,7 +47,7 @@
 {"id":"shop.family-time-games.com","store":"Family Time Games","url":"https://shop.family-time-games.com/","miles":21.7,"snippets":[]},
 {"id":"booksnbrews.com","store":"Books & Brews","url":"http://www.booksnbrews.com","miles":21.8,"snippets":[]},
 {"id":"hotspotcollectiblesandtoys.com","store":"Hot Spot Collectibles and Toys","url":"https://www.hotspotcollectiblesandtoys.com/","miles":22.2,"snippets":[]},
-{"id":"playtestlounge.com","store":"Play Test Lounge LLC","url":"https://www.playtestlounge.com","miles":23.8,"snippets":[]},
+{"id":"playtestlounge.com","store":"Play Test Lounge LLC","url":"https://www.playtestlounge.com","miles":23.8,"snippets":[],"error":"HTTP Error 403: Forbidden"},
 {"id":"nextlevelgamesmuncie.com","store":"NLG Carmel","url":"https://www.nextlevelgamesmuncie.com/carmel-events","miles":26.9,"snippets":[]},
 {"id":"indycollectorsemporium.com","store":"Collectors Emporium","url":"https://indycollectorsemporium.com/","miles":30.4,"snippets":[]}
 ]}
