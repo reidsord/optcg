@@ -1,7 +1,8 @@
 [
-{"id":"p733408","productId":733408,"cardId":"","name":"Extra Booster: East Blue Box","rarity":"","alt":null,"target":1,"qty":0,"price":398.76,"added":"2026-11-15"},
-{"id":"p733409","productId":733409,"cardId":"","name":"Extra Booster: East Blue Box Case","rarity":"","alt":null,"target":1,"qty":0,"price":3399.92,"added":"2026-11-15"},
+{"id":"p733408","productId":733408,"cardId":"","name":"Extra Booster: East Blue Box","rarity":"","alt":null,"target":1,"qty":0,"price":398.63,"added":"2026-11-15"},
+{"id":"p733409","productId":733409,"cardId":"","name":"Extra Booster: East Blue Box Case","rarity":"","alt":null,"target":1,"qty":0,"price":3299,"added":"2026-11-15"},
 {"id":"p733410","productId":733410,"cardId":"","name":"Extra Booster: East Blue Pack","rarity":"","alt":null,"target":1,"qty":0,"price":29.99,"added":"2026-11-15"},
 {"id":"p735500","productId":735500,"cardId":"EB06-001","name":"Monkey.D.Luffy","rarity":"L","alt":false,"target":4,"qty":0,"price":null,"added":"2026-12-01"},
-{"id":"p735501","productId":735501,"cardId":"EB06-007","name":"Yasopp","rarity":"C","alt":false,"target":4,"qty":0,"price":null,"added":"2026-12-01"}
+{"id":"p735501","productId":735501,"cardId":"EB06-007","name":"Yasopp","rarity":"C","alt":false,"target":4,"qty":0,"price":null,"added":"2026-12-01"},
+{"id":"p735950","productId":735950,"cardId":"EB06-017","name":"Makino","rarity":"C","alt":false,"target":4,"qty":0,"price":null,"added":"2026-12-02"}
 ]
