@@ -651,5 +651,19 @@
     "groupId": 24958,
     "file": "ST-38.json",
     "added": "2026-11-24"
+  },
+  {
+    "code": "OP19",
+    "name": "OP19: Come In, World",
+    "groupId": 24966,
+    "file": "OP19.json",
+    "added": "2026-12-05"
+  },
+  {
+    "code": "OP19-PR",
+    "name": "OP19: Come In, World Release Event Cards",
+    "groupId": 24967,
+    "file": "OP19-PR.json",
+    "added": "2026-12-05"
   }
 ]
